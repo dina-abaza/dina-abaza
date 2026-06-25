@@ -76,6 +76,7 @@ Front-End Developer with hands-on experience building production-level web appli
 
 `Next.js` · `Node.js` · `Tailwind CSS` · `Zustand` · `NextAuth.js` · `Axios`
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://grocy-web.vercel.app/)
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dina-abaza/gift-web)
 
 ---
@@ -111,6 +112,22 @@ Front-End Developer with hands-on experience building production-level web appli
 
 ---
 
+### Al-Dawlia Publishing — Digital Bookstore
+
+> A full-stack digital book management and sales platform with Stripe payments, JWT authentication, and interactive book galleries.
+
+- Secure JWT-based login and signup
+- Interactive book galleries and featured sliders via Swiper.js
+- Real-time cart with add/remove operations and Stripe checkout
+- Server-side rendering for optimized performance
+
+`Next.js` · `Node.js` · `Tailwind CSS` · `Zustand` · `Axios` · `Stripe` · `JWT`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://aldawlia-publishing.vercel.app/)
+[![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dina-abaza/aldawlia-publishing)
+
+---
+
 ### Hotel Booking App
 
 > Multilingual hotel booking app (Arabic / English) with full reservation flow and dual payment options.
@@ -120,7 +137,7 @@ Front-End Developer with hands-on experience building production-level web appli
 
 `React` · `Vite` · `Tailwind CSS` · `Zustand` · `react-i18next` · `JSON Server`
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://booking-hotels-khaki.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://booking-hotels-ue7g.vercel.app/)
 [![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dina-abaza/booking-hotels)
 
 ---
