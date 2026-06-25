@@ -1,3 +1,4 @@
+<div align="center">
 
 # Dina Nabil Abaza
 **Front-End Developer — Cairo, Egypt**
@@ -13,7 +14,7 @@
 
 ## About Me
 
-Front-End Developer with hands-on experience building production-level web applications — from multi-vendor SaaS platforms to e-commerce systems and booking applications.
+Front-End Developer with hands-on experience building production-level web applications — from multi-vendor SaaS platforms to e-commerce systems and social impact applications.
 
 - Experienced in **multi-role dashboard architecture**, **REST API integration**, and **authentication flows**
 - Working with the **latest React ecosystem versions**: React 19, Next.js 15, Tailwind CSS v4
@@ -52,7 +53,7 @@ Front-End Developer with hands-on experience building production-level web appli
 
 ## Featured Projects
 
-### sass lawyers multiVendor
+### LexaFlow — Multi-Vendor Legal Firm SaaS
 
 > **[Private Repository]** — A production-grade SaaS platform enabling multiple law firms to manage their full operational workflow from a single system.
 
@@ -64,18 +65,49 @@ Front-End Developer with hands-on experience building production-level web appli
 
 ---
 
-### Vitren — Furniture E-Commerce Platform
+### Giftly — Gift E-Commerce Platform
 
-> Full-stack e-commerce platform with admin dashboard, Stripe payments, and order management.
+> Full-stack gift marketplace with Google OAuth authentication, real-time order tracking, and a complete admin dashboard.
 
-- Admin dashboard: revenue tracking, product management, order status monitoring
-- Stripe + cash-on-delivery checkout
-- Fully responsive mobile-first design
+- Google OAuth one-click login via NextAuth.js
+- Real-time order status tracking (Pending → Delivered)
+- Admin dashboard: inventory management, order management, sales analytics
+- Interactive product galleries with Swiper.js
 
-`React` · `Tailwind CSS` · `Zustand` · `Axios` · `Node.js` · `Express.js` · `Stripe`
+`Next.js` · `Node.js` · `Tailwind CSS` · `Zustand` · `NextAuth.js` · `Axios`
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://e-commece-vitrine.vercel.app)
-[![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dina-abaza/E-commece-vitrine)
+[![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dina-abaza/gift-web)
+
+---
+
+### Down Syndrome Center Platform
+
+> A social impact web platform delivering personalized educational content for children with Down syndrome, with AI-powered assistance and appointment booking.
+
+- AI chat widget for instant parent and caregiver support
+- Survey-based personalization — adapts articles, videos, and tips to each child's age and needs
+- Appointment booking system for center visits
+- Events management and educational resources
+
+`React` · `Tailwind CSS` · `Zustand` · `Framer Motion` · `Axios` · `Node.js` · `Express.js`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://down-syndrome-one.vercel.app)
+[![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dina-abaza/down-syndrome)
+
+---
+
+### Aurora Software — Company Portfolio
+
+> Collaborative project: a professional company portfolio website with a contact form backed by MongoDB Atlas and secure API endpoints.
+
+- Full-stack contact form with MongoDB Atlas data persistence
+- Secure API endpoints via Next.js App Router
+- Responsive professional UI with react-icons and toast notifications
+
+`Next.js` · `Tailwind CSS` · `MongoDB Atlas` · `Mongoose` · `React Toastify`
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-taupe-beta-40.vercel.app)
+[![Repo](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dina-abaza/portfolio)
 
 ---
 
