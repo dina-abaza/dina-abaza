@@ -53,6 +53,33 @@ Front-End Developer with hands-on experience building production-level web appli
 
 ## Featured Projects
 
+### Clinixa — Chronic Disease Clinic Management System
+
+> **[Private Repository]** — A bilingual (Arabic/English) desktop clinic management system for chronic disease clinics in Egypt, unifying patient records, attendance, payments, and inventory in one offline-first application.
+
+- **Full RBAC system**: 17 granular permissions with doctor-controlled access levels
+- **Multi-branch architecture**: shared patient records across branches, branch-scoped activity (attendance, payments, inventory)
+- **Offline-first sync engine**: Outbox pattern syncing local SQLite to MongoDB Atlas
+- **Append-only audit trail**: immutable attendance records, no hard deletes on core entities
+- **Fully bilingual**: true RTL/LTR support with light/dark themes
+
+`React 19` · `TypeScript` · `Vite` · `Express` · `SQLite` · `Knex` · `Electron` · `Zod` · `JWT`
+
+---
+
+### BankReach — Banking Communication Dashboard
+
+> **[Private Repository]** — Arabic-first banking communication dashboard enabling bank staff to manage customers, create WhatsApp message templates, and run targeted campaigns with real-time progress tracking via WebSocket.
+
+- **Customer management**: browse, search, and filter by group (compliant / late / defaulted / transferred), with bulk Excel import
+- **Campaign lifecycle management**: draft → scheduled → running → completed, with live progress bar via WebSocket
+- **Dynamic message templates**: reusable WhatsApp templates with variables (`{{fullName}}`, `{{overdueDays}}`)
+- **Fully Arabic RTL interface** with Eastern Arabic numerals (`ar-EG` locale)
+
+`Next.js 16` · `React 19` · `Tailwind CSS v4` · `Socket.IO` · `Axios`
+
+---
+
 ### LexaFlow — Multi-Vendor Legal Firm SaaS
 
 > **[Private Repository]** — A production-grade SaaS platform enabling multiple law firms to manage their full operational workflow from a single system.
